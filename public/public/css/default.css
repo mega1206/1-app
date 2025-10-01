@@ -1,0 +1,12 @@
+body {
+    background-color: #ffffff;
+}
+.dropdown-menu {
+    background-color: #ebe6e6;
+}
+.carousel {
+    background-color: #000000
+}
+.carousel-item img {
+    margin: auto;
+}
